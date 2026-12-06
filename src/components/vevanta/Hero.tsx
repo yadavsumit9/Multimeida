@@ -11,13 +11,13 @@ export function Hero() {
     <section
       id="hero"
       aria-labelledby="hero-heading"
-      className="bg-[#FFFFFF] pb-14 pt-6 sm:pt-7 md:pb-16 md:pt-8 lg:pb-14 lg:pt-10 xl:pb-16 xl:pt-12"
+      className="bg-[#FFFFFF] pb-11 pt-4 sm:pb-14 sm:pt-7 md:pb-16 md:pt-8 lg:pb-14 lg:pt-10 xl:pb-16 xl:pt-12"
     >
-      <div className="mx-auto max-w-[1240px] px-5 md:px-8">
+      <div className="mx-auto max-w-[1240px] px-4 sm:px-5 md:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.06fr)_minmax(0,0.94fr)] lg:items-center lg:gap-10 xl:gap-14">
           {/* Founder artwork — centered first on mobile/tablet (<1024px), right column on desktop (>=1024px) */}
           <div className="flex justify-center lg:order-2">
-            <div className="w-[min(100%,clamp(264px,78vw,336px))] md:w-[min(392px,45svh)] lg:w-[min(100%,450px,64svh)] xl:w-[min(100%,526px,66svh)]">
+            <div className="w-[min(100%,clamp(250px,76vw,330px))] md:w-[min(392px,45svh)] lg:w-[min(100%,450px,64svh)] xl:w-[min(100%,526px,66svh)]">
               <img
                 src={FOUNDER_HERO_ARTWORK.src}
                 alt={t(FOUNDER_HERO_ARTWORK.altEn, FOUNDER_HERO_ARTWORK.altMr)}
@@ -32,7 +32,7 @@ export function Hero() {
           </div>
 
           {/* Brand message — stacked below artwork on mobile/tablet (<1024px), cohesive left column on desktop (>=1024px) */}
-          <div className="mt-5 flex min-w-0 flex-col sm:mt-6 md:mt-7 lg:order-1 lg:mt-0">
+          <div className="mt-4 flex min-w-0 flex-col sm:mt-6 md:mt-7 lg:order-1 lg:mt-0">
             <div className="min-w-0 motion-safe:animate-rise motion-reduce:animate-none">
               <div className="flex items-center gap-2.5 text-muted-foreground sm:gap-4">
                 <span className="eyebrow text-[0.625rem] tracking-[0.14em] sm:whitespace-nowrap sm:text-xs sm:tracking-[0.22em]">

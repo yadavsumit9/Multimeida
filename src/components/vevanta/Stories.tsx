@@ -102,24 +102,24 @@ export function Stories({ initialStories }: StoriesProps = {}) {
   };
 
   return (
-    <section id="stories" className="overflow-hidden bg-muted py-20 md:py-28">
-      <div className="mx-auto max-w-[1240px] px-5 md:px-8">
-        <div className="flex items-end justify-between gap-6">
-          <div>
-            <div className="flex items-center gap-4 text-primary">
+    <section id="stories" className="overflow-hidden bg-muted py-12 sm:py-16 md:py-28">
+      <div className="mx-auto max-w-[1240px] px-4 sm:px-5 md:px-8">
+        <div className="flex items-end justify-between gap-4 sm:gap-6">
+          <div className="min-w-0">
+            <div className="flex items-center gap-3 text-primary sm:gap-4">
               <span className="eyebrow">{t("Client Stories", "ग्राहकांच्या कथा")}</span>
-              <span className="h-px w-12 bg-primary/40" />
+              <span className="h-px w-8 bg-primary/40 sm:w-12" />
             </div>
-            <h2 className="mt-4 max-w-md text-3xl font-medium tracking-[-0.02em] md:text-4xl">
+            <h2 className="mt-3 max-w-md text-[1.75rem] font-medium leading-[1.15] tracking-[-0.02em] sm:mt-4 sm:text-3xl md:text-4xl">
               {t("Real people. Real growth.", "खरी माणसे. खरी प्रगती.")}
             </h2>
           </div>
-          <div className="flex gap-3">
+          <div className="flex shrink-0 gap-2.5 sm:gap-3">
             <button
               type="button"
               onClick={() => go(-1)}
               aria-label={t("Previous story", "मागील कथा")}
-              className="grid h-12 w-12 place-items-center rounded-full border border-border bg-background transition-colors hover:border-primary hover:text-primary"
+              className="grid h-11 w-11 place-items-center rounded-full border border-border bg-background transition-colors hover:border-primary hover:text-primary md:h-12 md:w-12"
             >
               <ChevronLeft className="h-5 w-5" />
             </button>
@@ -127,7 +127,7 @@ export function Stories({ initialStories }: StoriesProps = {}) {
               type="button"
               onClick={() => go(1)}
               aria-label={t("Next story", "पुढील कथा")}
-              className="grid h-12 w-12 place-items-center rounded-full bg-primary text-primary-foreground transition-shadow hover:shadow-primary"
+              className="grid h-11 w-11 place-items-center rounded-full bg-primary text-primary-foreground transition-shadow hover:shadow-primary md:h-12 md:w-12"
             >
               <ChevronRight className="h-5 w-5" />
             </button>
@@ -135,7 +135,7 @@ export function Stories({ initialStories }: StoriesProps = {}) {
         </div>
 
         <div
-          className="mt-12 flex items-center justify-center gap-4 md:gap-6"
+          className="mt-8 flex items-center justify-center gap-4 sm:mt-10 md:mt-12 md:gap-6"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
           onTouchStart={(e) => {
@@ -171,7 +171,7 @@ export function Stories({ initialStories }: StoriesProps = {}) {
                 onClick={() => !center && go(offset)}
                 className={`animate-rise relative shrink-0 overflow-hidden rounded-[24px] transition-all duration-500 ${
                   center
-                    ? "w-full max-w-[340px] shadow-lift"
+                    ? "w-full max-w-[300px] shadow-lift sm:max-w-[340px]"
                     : `w-[240px] cursor-pointer opacity-75 blur-[1px] hover:opacity-100 ${offset === -1 ? "hidden lg:block" : "hidden md:block"}`
                 }`}
               >
@@ -293,7 +293,7 @@ export function Stories({ initialStories }: StoriesProps = {}) {
         </div>
 
         <div
-          className="mt-10 flex justify-center gap-2"
+          className="mt-6 flex justify-center gap-1 sm:mt-8 md:mt-10"
           role="tablist"
           aria-label={t("Story slides", "कथा स्लाइड्स")}
         >
@@ -305,8 +305,13 @@ export function Stories({ initialStories }: StoriesProps = {}) {
               aria-selected={i === safeActive}
               onClick={() => selectIndex(i)}
               aria-label={t(`Go to story ${i + 1}`, `कथा ${i + 1} पाहा`)}
-              className={`h-2 rounded-full transition-all duration-300 ${i === safeActive ? "w-8 bg-primary" : "w-2 bg-input"}`}
-            />
+              className="inline-flex min-h-[36px] min-w-[28px] items-center justify-center px-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60 rounded-full"
+            >
+              <span
+                aria-hidden="true"
+                className={`block h-2 rounded-full transition-all duration-300 ${i === safeActive ? "w-8 bg-primary" : "w-2 bg-input"}`}
+              />
+            </button>
           ))}
         </div>
       </div>

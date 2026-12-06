@@ -111,7 +111,7 @@ function LearnPage() {
               <span className="eyebrow">{t("Learn", "शिका")}</span>
               <span className="h-px w-12 bg-primary" />
             </div>
-            <h1 className="mt-6 text-[2.8rem] font-medium leading-[1.05] md:text-6xl lg:text-[5rem]">
+            <h1 className="mt-5 text-[2.125rem] font-medium leading-[1.08] sm:mt-6 sm:text-[2.6rem] md:text-6xl md:leading-[1.05] lg:text-[5rem]">
               {t("Ideas that grow", "कल्पना ज्या वाढवतात")}
               <span className="text-primary"> {t("your business", "तुमचा व्यवसाय")}</span>
               <span className="text-accent">.</span>

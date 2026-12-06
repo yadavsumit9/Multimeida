@@ -30,10 +30,11 @@ function renderHome() {
   const rootRoute = createRootRoute({
     component: () => <Outlet />,
   });
+  const IndexComponent = IndexRoute.options.component;
   const homeRoute = createRoute({
     getParentRoute: () => rootRoute,
     path: "/",
-    component: IndexRoute.options.component,
+    ...(IndexComponent ? { component: IndexComponent } : {}),
   });
   const router = createRouter({
     routeTree: rootRoute.addChildren([homeRoute]),

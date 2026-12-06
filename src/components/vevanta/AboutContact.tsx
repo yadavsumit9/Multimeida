@@ -17,7 +17,6 @@ import {
   CONTACT_INFO,
   INITIAL_CONTACT_VALUES,
   SERVICE_OPTIONS,
-  scrollToSectionById,
   translateContactError,
   validateContactInput,
   type ContactFormValues,
@@ -104,7 +103,7 @@ function ProjectEnquiryForm() {
           <a
             href={CONTACT_INFO.whatsappHref}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#2165EC] px-6 py-3 text-sm font-semibold text-white shadow-[0_8px_20px_-4px_rgba(33,101,236,0.28)] transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 motion-reduce:transition-none"
           >
             <MessageCircle aria-hidden="true" className="h-4 w-4" strokeWidth={2} />
@@ -132,7 +131,7 @@ function ProjectEnquiryForm() {
       noValidate
       onSubmit={handleSubmit}
       aria-labelledby="contact-form-heading"
-      className="flex h-full flex-col rounded-[24px] border border-border bg-card p-6 shadow-[0_1px_2px_rgba(16,24,40,0.04),0_14px_36px_-20px_rgba(16,24,40,0.1)] sm:p-8 lg:rounded-[28px] lg:p-10"
+      className="flex h-full flex-col rounded-[22px] border border-border bg-card p-5 shadow-[0_1px_2px_rgba(16,24,40,0.04),0_14px_36px_-20px_rgba(16,24,40,0.1)] sm:rounded-[24px] sm:p-8 lg:rounded-[28px] lg:p-10"
     >
       <div>
         <h3
@@ -308,11 +307,11 @@ export function AboutContact() {
   return (
     <section
       aria-labelledby="about-contact-heading"
-      className="bg-[#F5F8FC] py-14 sm:py-20 lg:py-24"
+      className="bg-[#F5F8FC] py-12 sm:py-20 lg:py-24"
     >
-      <div className="mx-auto max-w-[1240px] px-5 md:px-8">
+      <div className="mx-auto max-w-[1240px] px-4 sm:px-5 md:px-8">
         {/* Section introduction */}
-        <div className="grid gap-4 sm:gap-5 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-end lg:gap-12">
+        <div className="grid gap-3.5 sm:gap-5 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-end lg:gap-12">
           <div>
             <div className="flex items-center gap-3 text-primary">
               <span
@@ -326,7 +325,7 @@ export function AboutContact() {
 
             <h2
               id="about-contact-heading"
-              className={`mt-3.5 text-balance text-[1.875rem] font-semibold leading-[1.12] tracking-[-0.025em] text-foreground sm:text-[2.375rem] lg:text-[3rem] ${
+              className={`mt-3 text-balance text-[1.75rem] font-semibold leading-[1.12] tracking-[-0.025em] text-foreground sm:mt-3.5 sm:text-[2.375rem] lg:text-[3rem] ${
                 isMarathi ? "" : "sm:max-w-[18ch]"
               }`}
             >
@@ -353,11 +352,11 @@ export function AboutContact() {
         </div>
 
         {/* Master unified two-column composition */}
-        <div className="mt-10 grid items-stretch gap-6 lg:mt-12 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-7">
+        <div className="mt-8 grid items-stretch gap-5 sm:mt-10 sm:gap-6 lg:mt-12 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-7">
           {/* Left column: Dark agency storytelling + verified trust + direct contact */}
           <div
             id="about"
-            className="scroll-mt-24 relative flex flex-col justify-between overflow-hidden rounded-[24px] border border-white/10 bg-[#0C1629] p-6 text-white shadow-[0_18px_48px_-24px_rgba(12,22,41,0.55)] sm:p-8 md:scroll-mt-28 lg:rounded-[28px] lg:p-10"
+            className="scroll-mt-24 relative flex flex-col justify-between overflow-hidden rounded-[22px] border border-white/10 bg-[#0C1629] p-5 text-white shadow-[0_18px_48px_-24px_rgba(12,22,41,0.55)] sm:rounded-[24px] sm:p-8 md:scroll-mt-28 lg:rounded-[28px] lg:p-10"
           >
             {/* Subtle restrained architectural sheen */}
             <div
@@ -428,16 +427,16 @@ export function AboutContact() {
                 <li>
                   <a
                     href={CONTACT_INFO.phoneHref}
-                    className="group flex min-h-[52px] items-center gap-3.5 rounded-xl px-2.5 py-2 transition-colors duration-200 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#669DFF]"
+                    className="group flex min-h-[54px] items-center gap-3 rounded-xl px-2 py-2.5 transition-colors duration-200 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#669DFF] sm:gap-3.5 sm:px-2.5"
                   >
                     <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-white/12 bg-white/[0.06] text-[#8BB4FF] transition-colors duration-200 group-hover:border-[#669DFF]/40 group-hover:bg-primary/20">
                       <Phone aria-hidden="true" className="h-[18px] w-[18px]" strokeWidth={1.8} />
                     </span>
                     <span className="min-w-0 flex-1">
                       <span className="block text-xs text-[#9AA9C3]">
-                        {t("Call us", "आम्हाला कॉल करा")}
+                        {t("Call Us", "आम्हाला कॉल करा")}
                       </span>
-                      <span className="mt-0.5 block text-[0.9375rem] font-medium text-white">
+                      <span className="mt-0.5 block text-[0.9375rem] font-medium leading-snug text-white">
                         {CONTACT_INFO.phoneDisplay}
                       </span>
                     </span>
@@ -452,8 +451,8 @@ export function AboutContact() {
                   <a
                     href={CONTACT_INFO.whatsappHref}
                     target="_blank"
-                    rel="noreferrer"
-                    className="group flex min-h-[52px] items-center gap-3.5 rounded-xl px-2.5 py-2 transition-colors duration-200 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#669DFF]"
+                    rel="noopener noreferrer"
+                    className="group flex min-h-[54px] items-center gap-3 rounded-xl px-2 py-2.5 transition-colors duration-200 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#669DFF] sm:gap-3.5 sm:px-2.5"
                   >
                     <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-white/12 bg-white/[0.06] text-[#4ADE80] transition-colors duration-200 group-hover:border-[#4ADE80]/40 group-hover:bg-[#25D366]/15">
                       <MessageCircle
@@ -466,7 +465,7 @@ export function AboutContact() {
                       <span className="block text-xs text-[#9AA9C3]">
                         {t("WhatsApp", "व्हॉट्सॲप")}
                       </span>
-                      <span className="mt-0.5 block text-[0.9375rem] font-medium text-white">
+                      <span className="mt-0.5 block text-[0.9375rem] font-medium leading-snug text-white">
                         {t("Chat with us anytime", "आमच्याशी कधीही संवाद साधा")}
                       </span>
                     </span>
@@ -480,14 +479,14 @@ export function AboutContact() {
                 <li>
                   <a
                     href={CONTACT_INFO.emailHref}
-                    className="group flex min-h-[52px] items-center gap-3.5 rounded-xl px-2.5 py-2 transition-colors duration-200 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#669DFF]"
+                    className="group flex min-h-[54px] items-center gap-3 rounded-xl px-2 py-2.5 transition-colors duration-200 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#669DFF] sm:gap-3.5 sm:px-2.5"
                   >
                     <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-white/12 bg-white/[0.06] text-[#FBBF24] transition-colors duration-200 group-hover:border-accent/40 group-hover:bg-accent/15">
                       <Mail aria-hidden="true" className="h-[18px] w-[18px]" strokeWidth={1.8} />
                     </span>
                     <span className="min-w-0 flex-1">
                       <span className="block text-xs text-[#9AA9C3]">{t("Email", "ईमेल")}</span>
-                      <span className="mt-0.5 block break-all text-[0.9375rem] font-medium text-white">
+                      <span className="mt-0.5 block text-[0.75rem] font-medium leading-snug tracking-[-0.01em] text-white [overflow-wrap:anywhere] sm:text-[0.9375rem] sm:tracking-normal">
                         {CONTACT_INFO.email}
                       </span>
                     </span>
@@ -500,26 +499,25 @@ export function AboutContact() {
 
                 <li>
                   <a
-                    href="#studio-location"
-                    onClick={(e) => {
-                      if (scrollToSectionById("studio-location")) {
-                        e.preventDefault();
-                      }
-                    }}
-                    className="group flex min-h-[52px] items-center gap-3.5 rounded-xl px-2.5 py-2 transition-colors duration-200 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#669DFF]"
+                    href={CONTACT_INFO.mapsLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex min-h-[54px] items-start gap-3 rounded-xl px-2 py-2.5 transition-colors duration-200 hover:bg-white/[0.06] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#669DFF] sm:gap-3.5 sm:px-2.5"
                   >
-                    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-white/12 bg-white/[0.06] text-[#8BB4FF] transition-colors duration-200 group-hover:border-[#669DFF]/40 group-hover:bg-primary/20">
+                    <span className="mt-0.5 grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-white/12 bg-white/[0.06] text-[#8BB4FF] transition-colors duration-200 group-hover:border-[#669DFF]/40 group-hover:bg-primary/20">
                       <MapPin aria-hidden="true" className="h-[18px] w-[18px]" strokeWidth={1.8} />
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className="block text-xs text-[#9AA9C3]">{t("Studio", "कार्यालय")}</span>
-                      <span className="mt-0.5 block text-[0.9375rem] font-medium text-white">
+                      <span className="block text-xs text-[#9AA9C3]">
+                        {t("Our Studio", "आमचे कार्यालय")}
+                      </span>
+                      <span className="mt-0.5 block text-[0.9375rem] font-medium leading-[1.45] text-white [overflow-wrap:break-word]">
                         {t(CONTACT_INFO.addressEn, CONTACT_INFO.addressMr)}
                       </span>
                     </span>
                     <ArrowUpRight
                       aria-hidden="true"
-                      className="h-4 w-4 shrink-0 text-[#8B9BB6] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white motion-reduce:transform-none"
+                      className="mt-3 h-4 w-4 shrink-0 text-[#8B9BB6] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-white motion-reduce:transform-none"
                     />
                   </a>
                 </li>
@@ -536,20 +534,20 @@ export function AboutContact() {
         {/* Bottom: Studio location & Google Maps integration */}
         <div
           id="studio-location"
-          className="scroll-mt-24 mt-6 overflow-hidden rounded-[24px] border border-border bg-card shadow-[0_1px_2px_rgba(16,24,40,0.04),0_12px_32px_-20px_rgba(16,24,40,0.09)] md:scroll-mt-28 lg:mt-7 lg:rounded-[28px]"
+          className="scroll-mt-24 mt-5 overflow-hidden rounded-[22px] border border-border bg-card shadow-[0_1px_2px_rgba(16,24,40,0.04),0_12px_32px_-20px_rgba(16,24,40,0.09)] sm:mt-6 sm:rounded-[24px] md:scroll-mt-28 lg:mt-7 lg:rounded-[28px]"
         >
-          <div className="flex flex-col gap-4 border-b border-border/80 px-6 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
-            <div className="flex items-start gap-3.5">
+          <div className="flex flex-col gap-4 border-b border-border/80 px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+            <div className="flex min-w-0 items-start gap-3.5">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-[14px] border border-primary/15 bg-[#EDF3FF] text-primary">
                 <MapPin aria-hidden="true" className="h-5 w-5" strokeWidth={1.8} />
               </span>
-              <div>
+              <div className="min-w-0">
                 <h3 className="text-lg font-semibold leading-snug tracking-[-0.015em] text-foreground sm:text-xl">
                   {t("Visit our studio", "आमच्या स्टुडिओला भेट द्या")}
                   <span className="text-accent">.</span>
                 </h3>
-                <p className="mt-0.5 text-sm text-muted-foreground">
-                  {t("Based in Jalgaon, Maharashtra, India.", "जळगाव, महाराष्ट्र, भारत येथे स्थित.")}
+                <p className="mt-0.5 text-sm leading-relaxed text-muted-foreground">
+                  {t(CONTACT_INFO.addressEn, CONTACT_INFO.addressMr)}
                 </p>
               </div>
             </div>
@@ -557,8 +555,8 @@ export function AboutContact() {
             <a
               href={CONTACT_INFO.mapsLink}
               target="_blank"
-              rel="noreferrer"
-              className="group inline-flex min-h-[44px] w-fit items-center gap-2 rounded-full border border-border bg-[#F8FAFC] px-5 py-2.5 text-sm font-medium text-foreground transition-colors duration-200 hover:border-primary/35 hover:bg-[#EDF3FF] hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+              rel="noopener noreferrer"
+              className="group inline-flex min-h-[44px] w-fit shrink-0 items-center gap-2 rounded-full border border-border bg-[#F8FAFC] px-5 py-2.5 text-sm font-medium text-foreground transition-colors duration-200 hover:border-primary/35 hover:bg-[#EDF3FF] hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
             >
               <span>{t("Open in Google Maps", "गूगल नकाशावर उघडा")}</span>
               <ArrowUpRight
@@ -578,7 +576,7 @@ export function AboutContact() {
               loading="lazy"
               allowFullScreen
               referrerPolicy="strict-origin-when-cross-origin"
-              className="block h-[280px] w-full border-0 sm:h-[340px] lg:h-[380px]"
+              className="block h-[240px] w-full border-0 sm:h-[340px] lg:h-[380px]"
             />
           </div>
         </div>

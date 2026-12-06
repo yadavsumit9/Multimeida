@@ -9,7 +9,7 @@ import { Services } from "@/components/vevanta/Services";
 import { About } from "@/components/vevanta/About";
 import { AboutContact } from "@/components/vevanta/AboutContact";
 import { Footer } from "@/components/vevanta/Footer";
-import { scrollToSectionById, WHATSAPP_CONTACT_URL } from "@/lib/contact";
+import { CONTACT_INFO, scrollToSectionById, WHATSAPP_CONTACT_URL } from "@/lib/contact";
 import { useT } from "@/lib/i18n";
 
 export const Route = createFileRoute("/")({
@@ -43,12 +43,14 @@ export const Route = createFileRoute("/")({
               "@id": "https://multimediamarketing.in/#business",
               name: "Multimedia Marketing",
               url: "https://multimediamarketing.in/",
-              telephone: "+91 93257 35756",
-              email: "multimediamarketing865@gmail.com",
+              telephone: CONTACT_INFO.phoneDisplay,
+              email: CONTACT_INFO.email,
               address: {
                 "@type": "PostalAddress",
+                streetAddress: "Near MB Zawar Classes, Ring Road",
                 addressLocality: "Jalgaon",
                 addressRegion: "Maharashtra",
+                postalCode: "425001",
                 addressCountry: "IN",
               },
               areaServed: { "@type": "City", name: "Jalgaon" },
@@ -104,7 +106,7 @@ function Index() {
         style={
           { background: "#25D366", "--glow-color": "rgba(37, 211, 102, 0.6)" } as CSSProperties
         }
-        className="social-glow fixed bottom-5 right-5 z-30 grid h-12 w-12 place-items-center rounded-full text-white transition-transform duration-300 hover:-translate-y-1 hover:scale-105 md:h-14 md:w-14"
+        className="social-glow fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-30 grid h-12 w-12 place-items-center rounded-full text-white transition-transform duration-300 hover:-translate-y-1 hover:scale-105 md:bottom-5 md:right-5 md:h-14 md:w-14"
       >
         {/* Call icon */}
         <Phone className="h-6 w-6 md:h-7 md:w-7" strokeWidth={2.2} />

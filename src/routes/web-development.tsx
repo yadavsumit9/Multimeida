@@ -176,7 +176,7 @@ function WebDevelopmentPage() {
               <span className="eyebrow">{t("Web Development", "वेबसाइट निर्मिती")}</span>
               <span className="h-px w-12 bg-primary" />
             </div>
-            <h1 className="mt-6 text-[2.8rem] font-medium leading-[1.03] md:text-7xl lg:text-[5.4rem]">
+            <h1 className="mt-5 text-[2.125rem] font-medium leading-[1.06] sm:mt-6 sm:text-[2.6rem] md:text-7xl md:leading-[1.03] lg:text-[5.4rem]">
               {t(
                 "Web development in Jalgaon that moves your",
                 "जळगावमधील वेबसाइट निर्मिती जी नेईल तुमचा",
@@ -226,7 +226,7 @@ function WebDevelopmentPage() {
           </div>
         </section>
 
-        <section className="bg-secondary/60 py-20 md:py-28">
+        <section className="bg-secondary/60 py-12 sm:py-16 md:py-28">
           <div className="mx-auto max-w-[1240px] px-5 md:px-8">
             <div className="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
               <div>
@@ -270,7 +270,7 @@ function WebDevelopmentPage() {
           </div>
         </section>
 
-        <section className="py-20 md:py-28">
+        <section className="py-12 sm:py-16 md:py-28">
           <div className="mx-auto max-w-[1240px] px-5 md:px-8">
             <div className="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
               <div>
@@ -334,7 +334,7 @@ function WebDevelopmentPage() {
           </div>
         </section>
 
-        <section className="py-20 md:py-28">
+        <section className="py-12 sm:py-16 md:py-28">
           <div className="mx-auto max-w-[1240px] px-5 md:px-8">
             <div className="max-w-2xl">
               <span className="eyebrow text-primary">{t("How it works", "आमची कार्यपद्धती")}</span>

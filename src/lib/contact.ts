@@ -4,13 +4,15 @@ import type { Lang } from "./i18n";
 export const WHATSAPP_CONTACT_URL = "https://wa.me/919226112790?text=Hello" as const;
 
 export const CONTACT_INFO = {
-  phoneDisplay: "+91 93257 35756",
-  phoneHref: "tel:+919325735756",
-  whatsappHref: "https://wa.me/919325735756",
-  email: "multimediamarketing865@gmail.com",
-  emailHref: "mailto:multimediamarketing865@gmail.com",
-  addressEn: "Jalgaon, Maharashtra, India",
-  addressMr: "जळगाव, महाराष्ट्र, भारत",
+  businessName: "Multimedia Marketing",
+  phoneDisplay: "+91 92261 12790",
+  phoneHref: "tel:+919226112790",
+  whatsappHref: WHATSAPP_CONTACT_URL,
+  email: "contact@multimediamarketing.in",
+  emailHref: "mailto:contact@multimediamarketing.in",
+  websiteUrl: "https://multimediamarketing.in/",
+  addressEn: "Near MB Zawar Classes, Ring Road, Jalgaon, Maharashtra – 425001, India.",
+  addressMr: "एमबी झंवर क्लासेसजवळ, रिंग रोड, जळगाव, महाराष्ट्र – ४२५००१, भारत.",
   mapsLink: "https://maps.app.goo.gl/T5FFoSJtDQVHkdnL8",
   // Verified Multimedia Marketing place pin in clean standard map view (!5e0!)
   mapEmbed:

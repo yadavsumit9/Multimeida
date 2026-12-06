@@ -67,15 +67,15 @@ function ServiceCard({ service, deliverablesHeading, isMarathi }: ServiceCardPro
         )}
       </div>
 
-      <h3 className="mt-5 text-[1.25rem] font-semibold leading-[1.3] tracking-[-0.015em] text-foreground lg:text-[1.3125rem]">
+      <h3 className="mt-4 text-[1.1875rem] font-semibold leading-[1.3] tracking-[-0.015em] text-foreground sm:mt-5 sm:text-[1.25rem] lg:text-[1.3125rem]">
         {service.title}
       </h3>
 
-      <p className="mt-2.5 text-[0.9375rem] font-normal leading-[1.6] text-muted-foreground lg:min-h-[4.5rem]">
+      <p className="mt-2 text-[0.9375rem] font-normal leading-[1.6] text-muted-foreground sm:mt-2.5 lg:min-h-[4.5rem]">
         {service.description}
       </p>
 
-      <div aria-hidden="true" className="my-5 h-px w-full bg-border/80" />
+      <div aria-hidden="true" className="my-4 h-px w-full bg-border/80 sm:my-5" />
 
       <div className="flex-1">
         <p
@@ -88,7 +88,7 @@ function ServiceCard({ service, deliverablesHeading, isMarathi }: ServiceCardPro
           {deliverablesHeading}
         </p>
 
-        <ul className="mt-3.5 space-y-2.5">
+        <ul className="mt-3 space-y-2 sm:mt-3.5 sm:space-y-2.5">
           {service.deliverables.map((item) => (
             <li
               key={item}
@@ -135,10 +135,10 @@ export function Services() {
     <section
       id="services"
       aria-labelledby="services-heading"
-      className="scroll-mt-24 border-y border-border/70 bg-[#F7F9FC] py-14 sm:py-20 md:scroll-mt-28 lg:py-24"
+      className="scroll-mt-24 border-y border-border/70 bg-[#F7F9FC] py-12 sm:py-20 md:scroll-mt-28 lg:py-24"
     >
-      <div className="mx-auto max-w-[1240px] px-5 md:px-8">
-        <div className="grid gap-4 sm:gap-5 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-end lg:gap-12">
+      <div className="mx-auto max-w-[1240px] px-4 sm:px-5 md:px-8">
+        <div className="grid gap-3.5 sm:gap-5 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] lg:items-end lg:gap-12">
           <div>
             <div className="flex items-center gap-3 text-primary">
               <span
@@ -150,7 +150,7 @@ export function Services() {
 
             <h2
               id="services-heading"
-              className={`mt-3.5 text-balance text-[1.875rem] font-semibold leading-[1.15] tracking-[-0.025em] text-foreground sm:text-[2.25rem] lg:text-[2.75rem] ${
+              className={`mt-3 text-balance text-[1.75rem] font-semibold leading-[1.15] tracking-[-0.025em] text-foreground sm:mt-3.5 sm:text-[2.25rem] lg:text-[2.75rem] ${
                 isMarathi ? "" : "sm:max-w-[20ch]"
               }`}
             >
@@ -176,7 +176,7 @@ export function Services() {
           </p>
         </div>
 
-        <div className="mt-9 grid grid-cols-1 gap-4 sm:mt-11 sm:grid-cols-2 sm:gap-5 lg:mt-12 lg:grid-cols-3 lg:gap-6">
+        <div className="mt-7 grid grid-cols-1 gap-3.5 sm:mt-11 sm:grid-cols-2 sm:gap-5 lg:mt-12 lg:grid-cols-3 lg:gap-6">
           {services.map((service) => (
             <ServiceCard
               key={service.id}

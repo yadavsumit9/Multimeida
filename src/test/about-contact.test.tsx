@@ -87,6 +87,15 @@ describe("AboutContact unified section", () => {
     expect(container.querySelectorAll("#contact")).toHaveLength(1);
     expect(container.querySelectorAll("#studio-location")).toHaveLength(1);
 
+    expect(CONTACT_INFO.phoneDisplay).toBe("+91 92261 12790");
+    expect(CONTACT_INFO.phoneHref).toBe("tel:+919226112790");
+    expect(CONTACT_INFO.whatsappHref).toBe("https://wa.me/919226112790?text=Hello");
+    expect(CONTACT_INFO.email).toBe("contact@multimediamarketing.in");
+    expect(CONTACT_INFO.emailHref).toBe("mailto:contact@multimediamarketing.in");
+    expect(CONTACT_INFO.addressEn).toBe(
+      "Near MB Zawar Classes, Ring Road, Jalgaon, Maharashtra – 425001, India.",
+    );
+
     expect(
       screen.getByRole("link", { name: new RegExp(CONTACT_INFO.phoneDisplay.replace("+", "\\+")) }),
     ).toHaveAttribute("href", CONTACT_INFO.phoneHref);
@@ -97,6 +106,10 @@ describe("AboutContact unified section", () => {
     expect(screen.getByRole("link", { name: new RegExp(CONTACT_INFO.email) })).toHaveAttribute(
       "href",
       CONTACT_INFO.emailHref,
+    );
+    expect(screen.getByRole("link", { name: /Our Studio/i })).toHaveAttribute(
+      "href",
+      CONTACT_INFO.mapsLink,
     );
     expect(screen.getByRole("link", { name: /Open in Google Maps/i })).toHaveAttribute(
       "href",
