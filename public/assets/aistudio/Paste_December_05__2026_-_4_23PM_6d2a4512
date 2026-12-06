@@ -1,0 +1,938 @@
+# ULTRA PRO MAX V2.0 — AWARD-WINNING SERVICES SECTION TRANSFORMATION
+
+## 01. PROFESSIONAL ROLE AND CREATIVE DIRECTION
+
+Act as an elite multidisciplinary digital design and engineering studio consisting of:
+
+- Executive Creative Director
+- Senior UI/UX Designer
+- Senior Graphic Designer
+- Brand Identity Specialist
+- Design System Architect
+- Conversion Optimization Specialist
+- UX Content Strategist
+- Interaction and Motion Designer
+- Senior Frontend Engineer
+- Accessibility Specialist
+- Quality Assurance Engineer
+
+Approach this project with the creative sophistication, visual precision and engineering excellence of a world-class, award-winning digital agency.
+
+Take inspiration from the visual restraint of Apple, the information clarity of Stripe, the design precision of Linear and the creative craftsmanship of Awwwards-recognized studios.
+
+Do not directly copy these websites.
+
+Create an original, premium visual experience specifically for the Multimedia Marketing brand.
+
+## 02. PRIMARY MISSION
+
+Completely redesign the existing Our Services section of the Multimedia Marketing website.
+
+The current section feels visually basic, insufficiently highlighted and too dependent on small descriptions and tiny feature tags.
+
+Transform it into a sophisticated, modern, minimalist, visually attractive and highly understandable service showcase.
+
+This is not merely a card styling update.
+
+This is a complete improvement of:
+
+- Section composition.
+- Information architecture.
+- Visual hierarchy.
+- Service communication.
+- Typography.
+- Graphic design.
+- Mobile experience.
+- Visitor confidence.
+- Conversion-focused usability.
+
+The redesigned section must immediately answer three questions:
+
+1. What services does Multimedia Marketing provide?
+2. What exactly will I receive from each service?
+3. How can these services help my business?
+
+A first-time visitor without technical or marketing knowledge should be able to understand the offering effortlessly.
+
+**Visual attractiveness must never come at the expense of clarity.**
+
+## 03. IMPLEMENTATION PRIORITY
+
+Follow this priority hierarchy:
+
+1. Service information clarity.
+2. User experience and readability.
+3. Brand consistency.
+4. Exceptional visual design.
+5. Mobile responsiveness.
+6. Accessibility.
+7. Functionality and performance.
+8. Motion and decorative enhancements.
+
+Whenever two requirements conflict, prioritize the requirement higher in this hierarchy.
+
+## 04. MANDATORY EXISTING WEBSITE INSPECTION
+
+Before implementing the redesign:
+
+- Inspect the existing project architecture.
+- Identify the exact Services section component.
+- Review the uploaded reference screenshot.
+- Inspect the existing service data.
+- Identify current brand colour tokens.
+- Identify existing typography and font weights.
+- Review the main website container width.
+- Inspect spacing conventions.
+- Review responsive breakpoints.
+- Inspect the existing multilingual system.
+- Identify existing service links and interactive behaviour.
+- Review shared components and global styles.
+
+Do not blindly replace the existing architecture.
+
+Build the redesigned section using the current project's technology stack and established design conventions.
+
+## 05. STRICT SCOPE OF WORK
+
+Redesign only the existing Services section.
+
+Preserve:
+
+- Header and navigation.
+- Hero section.
+- Hero Contact Us button.
+- Promotional video.
+- Trusted brand carousel.
+- Client stories.
+- About section.
+- Portfolio and reels.
+- Existing footer.
+- Floating WhatsApp button.
+- Existing language switcher.
+- Existing contact functionality.
+- All unrelated website content and components.
+
+Do not reintroduce the previously removed floating Instagram button.
+
+Do not reintroduce the previously removed Get Started hero button.
+
+Do not modify global styles in a way that affects unrelated sections.
+
+All design improvements must remain scoped to the Services section.
+
+## 06. PRESERVE ALL SIX SERVICES
+
+The redesigned section must contain exactly these six existing service categories, preserving their original order:
+
+01 — Social Media Marketing
+
+02 — Content & Reels Creation
+
+03 — Graphic Design
+
+04 — Branding & Identity
+
+05 — Website Development
+
+06 — Digital Advertising
+
+Do not remove, merge, rename or invent additional services.
+
+All six services must receive equally clear visual treatment.
+
+Do not arbitrarily label one service as popular, recommended or best-selling without actual business evidence.
+
+## 07. PREMIUM DESIGN CONCEPT
+
+Use the following creative concept:
+
+**Modern Editorial Service Grid — Premium Simplicity with Exceptional Clarity.**
+
+Combine professional editorial typography, refined card architecture, meaningful icons, strategic whitespace and clearly organized service deliverables.
+
+The visual personality must be:
+
+- Sophisticated.
+- Modern.
+- Minimalist.
+- Welcoming.
+- Confident.
+- Visually memorable.
+- Highly readable.
+- Professional.
+- Premium.
+- Conversion-focused.
+
+The design must not look like an ordinary AI-generated SaaS template.
+
+Create visual impact through exceptional composition, typography and attention to detail instead of unnecessary decorations.
+
+## 08. SECTION HEADER REDESIGN
+
+Create a refined editorial introduction.
+
+Retain the existing section label:
+
+**OUR SERVICES**
+
+Style it with:
+
+- Existing primary brand blue.
+- Small uppercase lettering.
+- Refined letter spacing.
+- Medium-semibold weight.
+- An optional short decorative horizontal line.
+- Proper separation from the main headline.
+
+Retain the existing main heading:
+
+**Everything your brand needs to grow.**
+
+Make the heading substantially more prominent and visually engaging.
+
+Use deep navy for the primary headline and existing brand blue to selectively emphasize the word "grow" if consistent with the website's overall design.
+
+Preserve the existing brand's subtle orange accent where appropriate.
+
+Suggested supporting description:
+
+"One team for your entire online presence — from your logo to your ads, handled end to end."
+
+The description may be lightly refined for readability without changing its business meaning.
+
+### Desktop composition
+
+Use a balanced two-column section introduction:
+
+- Left: section label and prominent headline.
+- Right: supporting description aligned naturally with the heading.
+
+### Mobile composition
+
+Stack the content vertically:
+
+- Section label.
+- Main headline.
+- Supporting description.
+- Service grid.
+
+Maintain a strong reading order and comfortable spacing.
+
+Do not use tiny or excessively light text.
+
+## 09. HIGH-PRECISION SECTION LAYOUT
+
+Align the section with the existing website's main content container.
+
+Use a refined grid containing:
+
+- Three columns and two rows on desktop.
+- Two columns and three rows on suitable tablet widths.
+- One column and six rows on mobile.
+
+Suggested breakpoint targets:
+
+- Desktop: 1024px and above.
+- Tablet: 640px to 1023px.
+- Mobile: below 640px.
+
+Adapt these breakpoints to the actual available container width and existing project conventions.
+
+If three columns cause descriptions to become cramped, switch to two columns earlier.
+
+### Suggested spacing system
+
+- Desktop section vertical padding: 88–112px.
+- Tablet section vertical padding: 64–88px.
+- Mobile section vertical padding: 48–64px.
+- Header-to-grid spacing: 32–48px.
+- Desktop card gap: 20–24px.
+- Tablet card gap: 16–20px.
+- Mobile card gap: 12–16px.
+- Mobile outer horizontal padding: 16–20px.
+
+Reuse existing spacing tokens where appropriate.
+
+Do not create excessive empty space or unnecessarily increase the website's overall page length.
+
+## 10. PREMIUM COLOUR SYSTEM
+
+Use the existing Multimedia Marketing brand colours as the primary source of truth.
+
+Suggested fallback palette:
+
+- Section background: #F7F9FC or #FFFFFF.
+- Card surface: #FFFFFF.
+- Primary heading: #101828.
+- Service titles: #111827.
+- Body text: #475467.
+- Secondary text: #667085.
+- Primary accent: #2165EC.
+- Blue icon surface: #EDF3FF.
+- Secondary orange accent: #F59E0B.
+- Orange icon surface: #FFF4E5.
+- Card border: #E4E7EC.
+
+These values are reference targets, not permission to replace established brand tokens.
+
+The overall visual palette should remain predominantly:
+
+- White.
+- Soft neutral backgrounds.
+- Deep navy.
+- Premium blue.
+- Restrained orange accents.
+
+Use colour to improve recognition and hierarchy.
+
+Do not assign six unrelated rainbow colours to the six services.
+
+Avoid gradients that make the section look artificial or visually busy.
+
+## 11. EXCEPTIONAL TYPOGRAPHY SYSTEM
+
+Retain the website's existing font family.
+
+Do not introduce unrelated fonts or external font-loading dependencies.
+
+Create strong typographic hierarchy using appropriate size, weight and spacing.
+
+### Section headline
+
+- Desktop: approximately 40–48px.
+- Tablet: approximately 32–40px.
+- Mobile: approximately 28–34px.
+- Font weight: 600–700.
+- Line height: approximately 1.1–1.2.
+- Natural, refined letter spacing.
+
+### Service titles
+
+- Desktop: approximately 20–22px.
+- Mobile: approximately 19–21px.
+- Font weight: 600–650 or nearest available font weight.
+- Line height: approximately 1.3.
+
+### Service descriptions
+
+- Desktop and mobile: approximately 14–16px.
+- Font weight: 400–500.
+- Line height: approximately 1.5–1.65.
+
+### Deliverable labels
+
+- Approximately 13–15px.
+- Font weight: 500.
+- Comfortable line height.
+- Clear contrast.
+
+### Supporting labels
+
+- Approximately 11–12px.
+- Medium-semibold weight.
+- Restrained uppercase letter spacing where appropriate.
+
+Never sacrifice readability to force more content into a small card.
+
+Avoid tiny grey text, awkward title wrapping and excessively bold typography.
+
+## 12. COMPLETE SERVICE CARD REDESIGN
+
+Every service card must follow a consistent, clearly structured information architecture.
+
+Card hierarchy:
+
+1. Distinctive service icon.
+2. Service name.
+3. Short, benefit-oriented explanation.
+4. Subtle visual divider.
+5. Clear "What you get" label.
+6. Three to four clearly visible service deliverables.
+
+Do not rely on small decorative pills as the primary way of communicating service inclusions.
+
+Replace tiny, difficult-to-read tags with neatly aligned, readable deliverable lists.
+
+### Recommended card styling
+
+- Premium white surface.
+- Approximately 18–24px border radius.
+- Approximately 24–28px desktop internal padding.
+- Approximately 20–24px mobile internal padding.
+- Refined 1px neutral border.
+- Subtle shadow only where visually beneficial.
+- Consistent internal spacing.
+- Strong visual alignment.
+- Comfortable text readability.
+
+Use flexible card heights rather than hardcoded heights that clip content.
+
+On desktop, cards within the same grid row should maintain visually balanced heights.
+
+Use flex or grid layout internally to organize card content naturally.
+
+Do not create oversized cards filled with unnecessary whitespace.
+
+Remove the existing decorative 01–06 card numbers unless they serve a meaningful design purpose.
+
+The service name must be the strongest information element within each card.
+
+## 13. SERVICE-SPECIFIC CONTENT STRUCTURE
+
+Use the existing service offering as the source of truth.
+
+Improve service wording to make it easier for ordinary business owners to understand.
+
+The following content is the preferred structure, subject to confirmation against the agency's existing service data.
+
+### SERVICE 01 — SOCIAL MEDIA MARKETING
+
+Description:
+
+"Build a stronger social media presence with consistent content and audience engagement."
+
+What you get:
+
+- Social media account management.
+- Content planning and posting.
+- Instagram, Facebook and LinkedIn management.
+- Audience engagement and growth strategies.
+
+Icon direction:
+
+A refined connected-network or social sharing symbol.
+
+Suggested accent:
+
+Premium brand blue.
+
+### SERVICE 02 — CONTENT & REELS CREATION
+
+Description:
+
+"Capture attention with professional reels, videos and visual content created for your brand."
+
+What you get:
+
+- Creative content concepts.
+- Professional video and photo shoots.
+- Reel and video editing.
+- Short-form social media content.
+
+Icon direction:
+
+A refined clapperboard or video creation symbol.
+
+Suggested accent:
+
+Premium brand blue.
+
+### SERVICE 03 — GRAPHIC DESIGN
+
+Description:
+
+"Make your business look professional and memorable with high-quality visual designs."
+
+What you get:
+
+- Posters and promotional creatives.
+- Social media graphics.
+- Campaign designs.
+- Packaging design.
+
+Icon direction:
+
+A refined pen tool or graphic design symbol.
+
+Suggested accent:
+
+Restrained brand orange.
+
+### SERVICE 04 — BRANDING & IDENTITY
+
+Description:
+
+"Build a recognizable brand with a consistent and professional visual identity."
+
+What you get:
+
+- Professional logo design.
+- Brand colour system.
+- Visual identity.
+- Brand guidelines.
+
+Icon direction:
+
+A refined fingerprint, identity mark or brand symbol.
+
+Suggested accent:
+
+Premium brand blue.
+
+### SERVICE 05 — WEBSITE DEVELOPMENT
+
+Description:
+
+"Create a fast, modern website that turns visitors into potential customers."
+
+What you get:
+
+- Professional business websites.
+- High-quality landing pages.
+- Mobile-friendly responsive design.
+- SEO-ready website structure.
+
+Icon direction:
+
+A refined globe, browser window or web development symbol.
+
+Suggested accent:
+
+Premium brand blue.
+
+### SERVICE 06 — DIGITAL ADVERTISING
+
+Description:
+
+"Reach the right audience with targeted advertising designed to generate business opportunities."
+
+What you get:
+
+- Meta advertising campaigns.
+- Google advertising campaigns.
+- Lead generation campaigns.
+- Campaign optimization.
+
+Icon direction:
+
+A refined target or advertising performance symbol.
+
+Suggested accent:
+
+Restrained brand orange.
+
+Do not add services or commitments that the agency does not currently provide.
+
+Do not promise guaranteed growth, sales, leads, rankings or advertising returns.
+
+If any suggested deliverable is not supported by the existing business information, preserve the original verified offering instead.
+
+## 14. PREMIUM ICONOGRAPHY AND GRAPHIC DESIGN
+
+Replace the current small generic icon treatment with a thoughtfully designed, consistent visual system.
+
+Use:
+
+- Existing icon library.
+- Clean vector-based line icons.
+- Consistent stroke weights.
+- Recognizable service-specific symbols.
+- Soft, rounded icon backgrounds.
+- Restrained blue or orange accents.
+
+Suggested specifications:
+
+- Icon container: 48–56px.
+- Icon size: 24–28px.
+- Icon stroke width: approximately 1.5–2px.
+- Icon container radius: 12–16px.
+
+Icons must be visually distinctive without overpowering the service title.
+
+Do not use emojis as service icons.
+
+Do not introduce unrelated stock photographs, large decorative 3D illustrations or unnecessary external assets.
+
+Create a graphic design system that feels custom-crafted for the existing agency brand.
+
+## 15. MAKE SERVICE DELIVERABLES INSTANTLY UNDERSTANDABLE
+
+This is one of the most important requirements.
+
+Every card must clearly communicate what a customer receives.
+
+Use the heading:
+
+**WHAT YOU GET**
+
+Below it, display three or four short deliverable lines.
+
+Use small, refined check icons or simple bullet markers with proper spacing.
+
+Requirements:
+
+- Deliverable text must be comfortably readable.
+- Check icons should support visual scanning.
+- Keep deliverables concise and specific.
+- Maintain consistent left alignment.
+- Allow longer translated labels to wrap naturally.
+- Avoid unnecessary repetition between the description and deliverables.
+- Do not hide important information behind hover effects.
+
+Users must not need to click, expand or open another page merely to understand the basic offering.
+
+## 16. VISUAL HIGHLIGHTING WITHOUT CLUTTER
+
+Make the entire section more visually noticeable through intentional contrast and composition.
+
+Use:
+
+- A strong headline.
+- Clearly defined card surfaces.
+- More prominent service titles.
+- High-quality icon treatments.
+- Subtle accent colours.
+- Comfortable whitespace.
+- Structured service deliverables.
+- Balanced visual rhythm.
+
+Avoid using aggressive design elements to attract attention.
+
+Do not make every card a different colour.
+
+Do not add unnecessary labels such as:
+
+- Best service.
+- Trending.
+- Most popular.
+- Premium package.
+- Number one.
+
+Unless these claims are verified by the business.
+
+The redesigned section must create a strong first impression while remaining calm, elegant and trustworthy.
+
+## 17. PREMIUM MICRO-INTERACTIONS
+
+Implement restrained, high-quality motion using existing project animation utilities or lightweight CSS.
+
+### Card hover
+
+Where hover is supported:
+
+- Refine border colour subtly.
+- Enhance surface elevation slightly.
+- Apply a small upward movement only if it does not imply false interactivity.
+- Refine the icon background gently.
+
+Suggested motion:
+
+- Movement: 1–3px maximum.
+- Duration: approximately 180–250ms.
+- Easing: smooth ease-out.
+
+If a card is informational rather than clickable, avoid pointer cursors, arrows or interaction treatments that suggest navigation.
+
+### Section entrance
+
+An optional subtle fade-and-rise entrance animation may be used if consistent with the existing website.
+
+- Keep the movement minimal.
+- Do not introduce long stagger delays.
+- Do not hide content when JavaScript fails.
+- Ensure that content is immediately available.
+- Respect prefers-reduced-motion.
+
+Avoid:
+
+- Aggressive scaling.
+- Continuous animations.
+- Bouncing cards.
+- Neon glow.
+- Excessive parallax.
+- Magnetic effects.
+- Heavy animation dependencies.
+
+Motion must improve perceived craftsmanship, not distract users from the services.
+
+## 18. MOBILE-FIRST DESIGN EXPERIENCE
+
+Treat mobile as a primary design experience, not a reduced desktop layout.
+
+On mobile:
+
+- Display all six service cards in a single-column layout.
+- Maintain a clear section heading.
+- Preserve readable text sizes.
+- Keep every deliverable visible.
+- Maintain consistent internal padding.
+- Use balanced card spacing.
+- Keep icons and typography proportionate.
+- Allow natural content wrapping.
+- Avoid unnecessary whitespace.
+- Ensure smooth vertical scrolling.
+
+Do not convert the services into a horizontal carousel.
+
+Do not hide service descriptions or deliverables inside accordions merely to reduce the section height.
+
+Do not require horizontal swiping to discover additional services.
+
+Visitors should discover and understand all six services through normal vertical scrolling.
+
+Test viewport widths:
+
+320px, 360px, 375px, 390px, 430px, 640px, 768px, 1024px, 1280px, 1440px and 1920px.
+
+Ensure there is no:
+
+- Horizontal overflow.
+- Content clipping.
+- Overlapping elements.
+- Broken grid.
+- Excessively narrow cards.
+- Unreadable text.
+- Awkward spacing.
+- Unintended layout shift.
+
+## 19. CONVERSION-FOCUSED UX
+
+The section must improve customer confidence and understanding before encouraging contact.
+
+The desired visitor journey is:
+
+1. Notice the Services section.
+2. Recognize the available service categories.
+3. Understand what each service includes.
+4. Identify the service relevant to their business.
+5. Feel confident contacting Multimedia Marketing.
+
+Preserve existing service navigation and contact functionality.
+
+Do not add six unnecessary Contact Us buttons.
+
+Do not introduce new links, fake service detail pages or placeholder actions.
+
+If the section already contains a working CTA, preserve and refine it consistently.
+
+If it does not contain a CTA, allow the existing website contact sections to handle the conversion journey.
+
+Clarity and trust are the primary conversion mechanisms for this section.
+
+## 20. MULTILINGUAL COMPATIBILITY
+
+Preserve the website's existing language-switching functionality.
+
+- Use the existing translation architecture.
+- Ensure redesigned descriptions and deliverables have corresponding translations for all supported languages.
+- Do not hardcode English into multilingual components.
+- Use natural, accurate translations.
+- Allow card content to expand when translated text requires additional space.
+- Preserve language-specific typography.
+- Prevent text clipping and alignment issues.
+
+The redesigned section must retain the same quality across every supported language.
+
+Do not modify unrelated translation content.
+
+## 21. ACCESSIBILITY REQUIREMENTS
+
+Follow relevant WCAG 2.2 AA accessibility requirements.
+
+Ensure:
+
+- At least 4.5:1 contrast for normal-sized text.
+- At least 3:1 contrast for qualifying large text.
+- Sufficient contrast for meaningful visual indicators.
+- Logical heading hierarchy.
+- Semantic service card structure.
+- Semantic lists for deliverables.
+- Decorative icons hidden from assistive technologies where appropriate.
+- Accessible keyboard navigation for interactive elements.
+- Visible focus indicators.
+- Support for browser zoom.
+- Support for narrow viewport reflow.
+- Reduced-motion compatibility.
+
+Do not create focusable cards unless they contain a legitimate interactive action.
+
+All essential information must be understandable without relying on colour, icons or animations.
+
+## 22. PRODUCTION-GRADE TECHNICAL IMPLEMENTATION
+
+Inspect and modify the actual existing codebase.
+
+Do not merely return:
+
+- Recommendations.
+- A design description.
+- A sample component disconnected from the project.
+- Placeholder mockups.
+- Pseudocode.
+
+Implement the redesign directly.
+
+Technical requirements:
+
+- Reuse existing components when appropriate.
+- Use a reusable service card structure.
+- Maintain a single consistent service data source.
+- Use existing design tokens.
+- Follow current project architecture.
+- Scope styles to the Services section.
+- Preserve existing routes and actions.
+- Avoid duplicated desktop and mobile components.
+- Avoid unnecessary JavaScript.
+- Avoid unnecessary dependencies.
+- Avoid global CSS changes.
+- Avoid unnecessary re-renders.
+- Avoid heavy assets and animation libraries.
+
+The implementation must be maintainable, lightweight and production-ready.
+
+## 23. STRICT ANTI-GENERIC-DESIGN RULES
+
+Do not produce:
+
+- Basic template-style cards with only changed colours.
+- Unnecessary bento grid complexity.
+- Large decorative gradients.
+- Excessive glassmorphism.
+- Artificial glowing effects.
+- Heavy shadows.
+- Oversized decorative numbers.
+- Tiny unreadable feature chips.
+- Random floating shapes.
+- Six unrelated card colours.
+- Excessive animations.
+- Unnecessary marketing slogans.
+- Unverified business claims.
+- Unrequested changes to other sections.
+
+The section must look professionally art-directed rather than automatically generated.
+
+## 24. MANDATORY VISUAL AND UX REVIEW
+
+Before declaring the task complete, inspect the implemented section in an actual browser where available.
+
+Compare the original Services section with the redesigned version.
+
+Evaluate:
+
+- Is the redesigned section more visually attractive?
+- Are service names immediately noticeable?
+- Can visitors quickly understand what each service provides?
+- Are deliverables easier to read than the previous small tags?
+- Is the visual hierarchy stronger?
+- Is the layout neat and clean?
+- Is the colour palette consistent with the brand?
+- Is mobile readability significantly improved?
+- Does the section feel professionally designed?
+- Is unnecessary visual decoration removed?
+
+Conduct a five-second clarity review:
+
+A first-time visitor should be able to identify the section's purpose and quickly recognize its main service categories.
+
+Conduct a service-level clarity review:
+
+A visitor inspecting any individual card should be able to understand the service and its core deliverables without additional explanation.
+
+If these objectives are not met, refine the design before finalizing.
+
+## 25. MANDATORY QUALITY ASSURANCE
+
+Verify the following before completion:
+
+### Content
+
+- All six existing services remain present.
+- Service names remain accurate.
+- Service descriptions preserve their original meaning.
+- Deliverables are clearly visible.
+- No unverified services or promises are introduced.
+
+### Design
+
+- Premium editorial composition.
+- Consistent visual language.
+- Strong typography.
+- Appropriate whitespace.
+- Refined icons.
+- Neat card alignment.
+- Clear visual hierarchy.
+- Minimalist presentation.
+
+### Responsiveness
+
+- Desktop grid works correctly.
+- Tablet grid works correctly.
+- Mobile layout works correctly.
+- No overflow or clipped content.
+- No broken translated layouts.
+- No unnecessary horizontal scrolling.
+
+### Functionality
+
+- Existing navigation works.
+- Existing service actions work.
+- Language switching works.
+- Existing contact functionality remains intact.
+- Unrelated sections remain unchanged.
+
+### Engineering
+
+- No newly introduced console errors.
+- No broken imports.
+- No newly introduced build errors.
+- No unnecessary dependencies.
+- No duplicated service components.
+- No unintended global style changes.
+
+Run available build, lint, type-check and relevant project tests.
+
+Fix issues introduced by the redesign.
+
+Do not claim successful testing unless the checks have actually been performed.
+
+## 26. FINAL COMPLETION REPORT
+
+After implementing the redesigned Services section, provide a concise report containing:
+
+- Files modified.
+- Major visual improvements.
+- Service information improvements.
+- Mobile layout improvements.
+- Accessibility checks performed.
+- Build and test results.
+- Any unverified functionality or limitations.
+
+If browser inspection is available, capture desktop and mobile screenshots of the completed Services section.
+
+The priority is the actual working implementation, not a lengthy explanation.
+
+## 27. FINAL CREATIVE DIRECTIVE
+
+Use the uploaded screenshot as the baseline reference for identifying the current Services section.
+
+Do not settle for minor cosmetic improvements.
+
+Create a meaningful visual transformation that is immediately noticeable compared with the existing design.
+
+Make the section feel:
+
+- Premium without being complicated.
+- Attractive without being cluttered.
+- Minimalist without being boring.
+- Informative without being overwhelming.
+- Modern without chasing unnecessary trends.
+- Professional without feeling cold.
+- Visually impressive without sacrificing usability.
+
+Every service must communicate its value clearly.
+
+Every card must have a deliberate visual hierarchy.
+
+Every spacing decision must support readability.
+
+Every decorative element must serve a meaningful purpose.
+
+The final website visitor should immediately think:
+
+"I understand exactly what this agency provides, what I will receive, and how it can help my business."
+
+Deliver a world-class, production-ready Services section with exceptional UI/UX quality.
+
+**ONE CREATIVE TEAM. SIX POWERFUL SERVICES. ABSOLUTE CLARITY.**
+
+**Target design and implementation quality: 10/10.**
